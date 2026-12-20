@@ -2,6 +2,9 @@
   "@jupyterlab/apputils-extension:themes": {
     "theme": "Monokai"
   },
+  "@jupyterlab/apputils-extension:sessionDialogs": {
+    "skipKernelRestartDialog": true
+  },
   "@jupyterlab/completer-extension:manager": {
     "autoCompletion": true
   },
