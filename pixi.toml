@@ -1,0 +1,21 @@
+[workspace]
+name = "xeus-r-threads-demo"
+channels = ["conda-forge"]
+platforms = ["linux-64", "osx-arm64"]
+
+[dependencies]
+python = "3.13.*"
+nodejs = ">=22"
+jupyterlab = ">=4.5,<5"
+jupyterlite-core = ">=0.7"
+jupyter_server = "*"
+pip = "*"
+
+[pypi-dependencies]
+# jupyterlite/xeus#393: the loader for the packages of the emscripten 7
+# channel (not released yet)
+jupyterlite-xeus = { git = "https://github.com/martinRenou/jupyterlite-xeus.git", rev = "c24efd8a4d9adc4dcebc5b2c72cc9572f84d0d48" }
+
+[tasks]
+build = "jupyter lite build --contents content --output-dir dist && python isolate.py dist"
+serve = "python -m http.server --directory dist 8000"

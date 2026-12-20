@@ -1,0 +1,13 @@
+# The packages of the kernel (wasm), from the experimental emscripten-forge
+# channel built with emscripten 7.
+name: xeus-r-threads
+channels:
+  - https://prefix.dev/emscripten-forge/7x-experimental
+  - https://prefix.dev/conda-forge
+dependencies:
+  - xeus-r
+  - r-base=4.5
+  # an R package that uses threads
+  - r-rvinecopulib
+  # the flavor with threads (the default flavor has none)
+  - emscripten-abi=*=pthreads_*
