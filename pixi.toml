@@ -15,6 +15,9 @@ pip = "*"
 # jupyterlite/xeus#393: the loader for the packages of the emscripten 7
 # channel (not released yet)
 jupyterlite-xeus = { git = "https://github.com/martinRenou/jupyterlite-xeus.git", rev = "c24efd8a4d9adc4dcebc5b2c72cc9572f84d0d48" }
+# the look: Monokai theme (selected in overrides.json) and editor extras
+jupyter-monokai-theme = "*"
+jupyter-codemirror-extras = "*"
 
 [tasks]
 build = "jupyter lite build --contents content --output-dir dist && python isolate.py dist"
