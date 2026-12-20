@@ -1,6 +1,6 @@
 {
   "@jupyterlab/apputils-extension:themes": {
-    "theme": "Monokai"
+    "theme": "VS Code Dark+"
   },
   "@jupyterlab/apputils-extension:sessionDialogs": {
     "skipKernelRestartDialog": true
