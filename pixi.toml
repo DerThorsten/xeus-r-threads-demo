@@ -17,7 +17,7 @@ pip = "*"
 jupyterlite-xeus = { git = "https://github.com/martinRenou/jupyterlite-xeus.git", rev = "c24efd8a4d9adc4dcebc5b2c72cc9572f84d0d48" }
 # the look: jupyter-modernize (editor keys, themes, defaults; brings
 # jupyter-monokai-theme and jupyter-codemirror-extras)
-jupyter-modernize = "*"
+jupyter-modernize = ">=0.2"
 
 [tasks]
 build = "jupyter lite build --contents content --output-dir dist && python isolate.py dist"
