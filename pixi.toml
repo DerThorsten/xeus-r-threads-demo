@@ -13,8 +13,9 @@ pip = "*"
 
 [pypi-dependencies]
 # jupyterlite/xeus#393: the loader for the packages of the emscripten 7
-# channel (not released yet)
-jupyterlite-xeus = { git = "https://github.com/martinRenou/jupyterlite-xeus.git", rev = "c24efd8a4d9adc4dcebc5b2c72cc9572f84d0d48" }
+# channel (not released yet), plus jupyterlite/xeus#396: without it the
+# kernel can die on a cross-origin isolated page while it reads files
+jupyterlite-xeus = { git = "https://github.com/DerThorsten/jupyterlite-xeus-loader.git", rev = "7b496262a50b66d8d02afdd874bf693553a970db" }
 # the look: jupyter-modernize (editor keys, themes, defaults; brings
 # jupyter-monokai-theme and jupyter-codemirror-extras)
 jupyter-modernize = ">=0.2"
